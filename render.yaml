@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: lingua-pdf-translator
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: DEEPL_API_KEY
+        sync: false
